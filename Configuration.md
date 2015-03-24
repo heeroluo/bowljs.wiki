@@ -1,0 +1,39 @@
+# 加载器配置
+
+## libPath `String`
+类库路径，详见项目首页说明。*不*建议设成与appPath一致。
+
+## appPath `String`
+应用路径，详见项目首页说明。*不*建议设成与libPath一致。
+
+## debug `Boolean`
+是否调试模式。调试模式下会加载文件的开发版本（`*-debug.js` ）。
+当URL中包含 `debug` 参数时（如 http://www.abc.com/index.html?debug），此配置项的值默认为true；当URL中包含`nondebug`参数时（如 http://www.abc.com/index.html?nondebug），此配置项的值默认为false。
+
+## charset `String | Function`
+模块文件编码。示例：
+    bowljs.config({
+        charset: 'utf-8'
+    });
+
+## map `Array`
+模块地址映射。常用于添加时间戳：
+    bowljs.config({
+        map: [
+            [/(.*)/, '$1?20150211']
+        ]
+    });
+
+## preload `Array`
+预加载。常用于处理老旧浏览器的兼容性：
+    bowljs.config({
+        preload: [
+            Function.prototype.bind ? '' : 'es5-shim',
+            window.JSON ? '' : 'json2'
+        ]
+    });
+使用此配置项时要注意：
+* 空字符串会被忽略。
+* URL会经过与require函数一样的地址转换以及map配置项的映射。
+* 预加载的文件不支持模块化机制。
+* 多个预加载的文件是并行加载的，如果它们之间有依赖关系，可能会出现异常。

@@ -4,6 +4,11 @@
 ## appPath `String`
 应用路径，详见项目首页说明。*不*建议设成与libPath一致。
 
+## debug `Boolean`
+是否调试模式。调试模式下会加载文件的开发版本（`*-debug.js` ）。  
+当URL中包含 `debug` 参数时（如 index.html?debug），此配置项的值默认为true；  
+当URL中包含`nondebug`参数时（如 index.html?nondebug），此配置项的值默认为false。
+
 ## map `Array`
 模块地址映射。常用于添加时间戳：
 
@@ -12,11 +17,6 @@
             [/(.*)/, '$1?20150211']
         ]
     });
-
-## debug `Boolean`
-是否调试模式。调试模式下会加载文件的开发版本（`*-debug.js` ）。  
-当URL中包含 `debug` 参数时（如 index.html?debug），此配置项的值默认为true；  
-当URL中包含`nondebug`参数时（如 index.html?nondebug），此配置项的值默认为false。
 
 ## charset `String | Function`
 模块文件编码。示例：

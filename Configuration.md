@@ -9,7 +9,7 @@
 当URL中包含 `debug` 参数时（如 index.html?debug），此配置项的值默认为true；  
 当URL中包含`nondebug`参数时（如 index.html?nondebug），此配置项的值默认为false。
 
-## map `Array`
+## map `Array<Function>`
 模块地址映射。常用于添加时间戳：
 
     bowljs.config({
@@ -25,7 +25,7 @@
         charset: 'utf-8'
     });
 
-## preload `Array<Function>`
+## preload `Array<String>`
 预加载。常用于处理老旧浏览器的兼容性：
 
     bowljs.config({

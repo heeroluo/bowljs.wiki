@@ -25,7 +25,7 @@
         charset: 'utf-8'
     });
 
-## preload `Array`
+## preload `Array<Function>`
 预加载。常用于处理老旧浏览器的兼容性：
 
     bowljs.config({

@@ -14,7 +14,7 @@
 
     bowljs.config({
         map: [
-            [/(.*)/, '$1?20150211']
+            function(url) { url.search = '?20160215'; }
         ]
     });
 

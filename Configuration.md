@@ -5,9 +5,9 @@
 应用路径，详见项目首页说明。在实际项目中*不*建议设成与libPath一致。
 
 ## debug `Boolean`
-是否调试模式。调试模式下会加载文件的开发版本（`*-debug.js` ）。  
-当URL中包含 `debug` 参数时（如 index.html?debug），此配置项的值默认为true；  
-当URL中包含`nondebug`参数时（如 index.html?nondebug），此配置项的值默认为false。
+是否调试模式。调试模式下会加载文件的debug版本（`*-debug.js` ）。注意：
+- 可以通过在URL中增加`debug`参数（如 index.html?debug）把值强制设为true；  
+- 可以通过在URL中增加`nondebug`参数（如 index.html?nondebug）把值强制设为false。
 
 ## map `Array<Function>`
 模块地址映射。常用于添加时间戳：

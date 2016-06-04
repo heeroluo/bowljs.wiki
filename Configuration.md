@@ -1,4 +1,4 @@
-## libPath `String`
+## libPath `String`  
 类库路径，模块id不以`/`开头且不是绝对路径时（例如`dom/1.1.x/index`），基于此路径进行解析。在实际项目中*不*建议设成与appPath一致。
 
 ## appPath `String`

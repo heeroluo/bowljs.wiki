@@ -50,7 +50,7 @@
         require('c');
     }
 
-a、b、c三个模块都会被加载。如果想避免这种情况，可以使用 `require.async` 方法，其函数原型与全局require一致，且参数无须一定为字符串字面量：
+a、b、c三个模块都会被加载。如果想避免这种情况，可以使用 `require.async` 方法，其函数原型与全局require一致，且参数不一定要为字符串字面量：
 
     var id;
     if (value == 1) {

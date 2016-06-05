@@ -1,1 +1,1 @@
-Welcome to the bowljs wiki!
+请在右侧列表中寻找你感兴趣的文章。

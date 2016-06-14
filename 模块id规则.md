@@ -1,5 +1,5 @@
 ## 默认文件名
-如果模块id是目录（以 `/` 结尾`），会补充默认的文件名 `index` 。所以 `/common/header/` 等价于 `/common/header/index` 。
+如果模块id是目录（以 `/` 结尾），会补充默认的文件名 `index` 。所以 `/common/header/` 等价于 `/common/header/index` 。
 
 ## 默认后缀
 默认后缀为 `.js` 。所以 `/common/header/index` 等价于 `/common/header/index.js` 。
